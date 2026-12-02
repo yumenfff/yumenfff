@@ -43,6 +43,14 @@
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a>
 
 <br/>
+
+## Codewars
+
+<br/>
+
+[![Codewars](https://www.codewars.com/users/yumenfff/badges/large)](https://www.codewars.com/users/yumenfff)
+
+<br/>
 <br/>
 
 [![Gmail Badge](https://img.shields.io/badge/Email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:yumenfff@gmail.com)](mailto:yumenfff@gmail.com)
