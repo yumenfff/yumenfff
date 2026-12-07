@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/29/bc/2e/29bc2e44e8c5f0c215f4a206c1550a45.gif" width="100%" height="600" style="object-fit: cover;" />
+<img src="https://i.pinimg.com/originals/29/bc/2e/29bc2e44e8c5f0c215f4a206c1550a45.gif" width="100%" height="610" style="object-fit: cover;" />
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 
 <!-- ![LeetCode](https://leetcard.jacoblin.cool/yumenfff?theme=dark) -->
-![LeetCode](https://leetcard.jacoblin.cool/yumenfff?theme=nord&width=550&height=200&radius=5&animation=true)
+![LeetCode](https://leetcard.jacoblin.cool/yumenfff?theme=nord&width=500&height=200&radius=5&animation=true)
 
 <!--
 ## Codewars
